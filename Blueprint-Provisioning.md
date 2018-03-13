@@ -19,4 +19,4 @@ Usage
 
 The command asks for the credentials of the PeerOS or the Bazaar account based on the user variables specified in the `Subutai.json` file. 
 
-[WARNING] if you have a new PeerOS make sure to change the default UI console password. It’s default credentials are ‘admin’ / ‘secret’.
+**[WARNING]** if you have a new PeerOS make sure to change the default UI console password. It’s default credentials are ‘admin’ / ‘secret’.

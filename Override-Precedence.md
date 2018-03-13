@@ -44,3 +44,8 @@ So the precedence to override from 'strongest' first to 'weaker' is as follows:
 3. Per Project Settings
 4. Smart Defaults
 
+
+<!--
+PARENT_PATH: Guides
+ORIGIN: github
+-->

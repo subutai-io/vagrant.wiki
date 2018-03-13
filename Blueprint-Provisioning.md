@@ -1,4 +1,4 @@
-* Blueprint provisioning occurs in two modes: *
+** Blueprint provisioning occurs in two modes: **
 
 * Peer mode - builds peer local environments with the blueprint (no Bazaar)
 * Bazaar mode - builds bazaar environments with the blueprint

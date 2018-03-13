@@ -15,7 +15,7 @@ Usage
 -----------
 1. Place the blueprint file, Subutai.json, as a sibling next to the Vagrantfile
 2. Edit vagrant-subutai.yml to set settings including the SUBUTAI_ENV_TYPE
-3. Run `vagrant subutai blueprint` to provision the blueprint
+3. Run `vagrant provision or vagrant subutai blueprint` to provision the blueprint
 
 The command asks for the credentials of the PeerOS or the Bazaar account based on the user variables specified in the `Subutai.json` file. 
 

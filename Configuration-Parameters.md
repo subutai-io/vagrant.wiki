@@ -29,3 +29,8 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 **NOTE**: the console `admin` user password needs to be set to something other than `secret`
 
 Some of these may change. Nothing is guaranteed.
+
+<!--
+PARENT_PATH: Guides
+ORIGIN: github
+-->

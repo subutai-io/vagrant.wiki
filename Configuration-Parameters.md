@@ -17,6 +17,7 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | AUTHORIZED_KEYS | null | path | done | appends (file specified by path value) contents to `subutai` and `root` user's `.ssh/authorized_keys` files |
 | BRIDGE | null | string | done | sets the name of the bridge interface to use on local hypervisor host |
 | DISK_SIZE | 100 | int | done | sets the size of the VM disks in unit gb |
+| SUBUTAI_DISK_PATH | null | string | done | sets the path of VM disk |
 | SUBUTAI_ENV_TYPE | null | string | done | Blueprint Provisioning environment type (`bazaar` or `peer`) | 
 | SUBUTAI_NAME | My Peer | string | done | sets the name of the peer  |
 | SUBUTAI_SCOPE | Public | string | done | sets the peer's scope (`Public` or  `Private`) |

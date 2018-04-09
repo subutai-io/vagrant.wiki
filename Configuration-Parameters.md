@@ -28,8 +28,9 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | BAZAAR_PASSWORD | null | string | done | the password of the Bazaar user |
 | LIBVIRT_USER | null | string | done | sets the libvirt user for remote operation |
 | LIBVIRT_HOST | null | string | done | sets the libvirt host for remote operation |
+| LIBVIRT_PORT | 22 | int | done | sets the libvirt port for remote operation |
 | LIBVIRT_MACVTAP | false | bool | done | use macvtap interface | 
-| LIBVIRT_NO_BRIDGE | false | bool | done | enable/disable bridge interface |
+| LIBVIRT_NO_BRIDGE | false | bool | done | `enable`/`disable` bridge interface |
 
 **NOTE**: the console `admin` user password needs to be set to something other than `secret`
 

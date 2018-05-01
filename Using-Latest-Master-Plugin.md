@@ -26,3 +26,16 @@ You can use them with the following providers:
 * parallels
 * hyper-v
 
+First initialize your Vagrantfile, then bring up the box for the default virtualbox provider:
+
+```shell
+vagrant init --minimal subutai/stretch-master
+vagrant up
+```
+
+If you want to use another provider just add the provider switch like below for libvirt. Be aware that each provider requires its own installation and configuration in advance: 
+
+```shell
+vagrant init --minimal subutai/stretch-master
+vagrant up --provider libvirt
+```

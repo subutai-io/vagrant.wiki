@@ -4,7 +4,7 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | ---- | ------- | ---- | ----- | ----------------- |
 | DESIRED_CONSOLE_PORT | 9999 | int | done | console port desired if available |
 | ALLOW_INSECURE | false | bool | done | allow insecure CDN downloads | 
-| SUBUTAI_ENV | prod | enum | done | Subutai environment to use: prod, master, dev |
+| SUBUTAI_ENV | prod | enum | done | Subutai environment to use: prod, master, dev, sysnet |
 | SUBUTAI_PEER | true | bool | done | provision the management console (peer) |
 | SUBUTAI_RAM | 4096 (MB) | int | done | RAM memory assigned to the VM in MB |
 | SUBUTAI_CPU | 2 | int | done | virtual CPU's assign to the VM |

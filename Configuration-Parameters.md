@@ -13,7 +13,7 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | SUBUTAI_MAN_TMPL | null | path | done | path to executable hook or management template to provision |
 | APT_PROXY_URL | null | URL | done | alters apt configuration to use this apt-proxy |
 | PROVISION | true | bool | done | enables or disables Subutai provisioning (including snap) |
-| PASSWORD_OVERRIDE | null | string | done | overrides the `subutai` user's password, root is not effected |
+| PASSWORD_OVERRIDE | null | string | done | overrides the `subutai` VM user's password, root is not effected |
 | AUTHORIZED_KEYS | null | path | done | appends (file specified by path value) contents to `subutai` and `root` user's `.ssh/authorized_keys` files |
 | BRIDGE | null | string | done | sets the name of the bridge interface to use on local hypervisor host |
 | DISK_SIZE | 100 | int | done | sets the size of the VM disks in unit gb |
@@ -22,7 +22,7 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | SUBUTAI_NAME | My Peer | string | done | sets the name of the peer  |
 | SUBUTAI_SCOPE | Public | string | done | sets the peer's scope (`Public` or  `Private`) |
 | SUBUTAI_USERNAME | `admin` | string | done | the name of the peer console user with admin rights |
-| SUBUTAI_PASSWORD | null | string | done | the password of the peer console user with admin rights |
+| SUBUTAI_PASSWORD | null | string | done | the password of the PeerOs user with admin rights |
 | USER_VARIABLES | null | JSON Object | done | sets the Blueprint's user-variables Ex: `{"environmentName": "My Environment"}` |
 | BAZAAR_EMAIL | null | string | done | the email identity of the Bazaar user to register the peer under |
 | BAZAAR_PASSWORD | null | string | done | the password of the Bazaar user |

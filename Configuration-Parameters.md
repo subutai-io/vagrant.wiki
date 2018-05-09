@@ -31,6 +31,7 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | LIBVIRT_PORT | 22 | int | done | sets the libvirt port for remote operation |
 | LIBVIRT_MACVTAP | false | bool | done | use macvtap interface | 
 | LIBVIRT_NO_BRIDGE | false | bool | done | `enable`/`disable` bridge interface |
+| BAZAAR_NO_AUTO | false | bool | done | `enable`/`disable` auto registration PeerOs to Bazaar |
 
 **NOTE**: the console `admin` user password needs to be set to something other than `secret`
 

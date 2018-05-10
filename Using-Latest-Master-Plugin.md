@@ -3,7 +3,7 @@ Download and Install Plugin
 
 You first have to download and install the plugin:
 
-**1. Download [here](https://cdn.subutai.io:8338/kurjun/rest/raw/download?id=cfdd6f8c-f4da-4f4e-a549-8f5140643cbb)**
+**1. Download [here](https://cdn.subutai.io:8338/kurjun/rest/raw/download?id=0f0d6585-9f7b-4c33-9d3a-52aa75490198)**
 
 **2. Install plugin:**
 

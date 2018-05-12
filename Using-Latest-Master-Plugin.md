@@ -24,7 +24,7 @@ You can use them with the following providers:
 * vmware-desktop
 * vmware-fusion
 * parallels
-* hyper-v
+* hyperv
 
 > **WARNING**: These boxes and the plugin will not use the `MASTER` staging environment by default. They will still use production, in which case they might malfunction. To use the `MASTER` staging environment you must make sure to set the SUBUTAI_ENV parameter to master. 
 

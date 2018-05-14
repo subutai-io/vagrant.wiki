@@ -15,7 +15,6 @@ Launching a Peer
 This plugin works with the master branch boxes so you'll need to use those box names which have the `-master` suffix:
 
 * subutai/stretch-master
-* subutai/xenial-master
 
 You can use them with the following providers:
 

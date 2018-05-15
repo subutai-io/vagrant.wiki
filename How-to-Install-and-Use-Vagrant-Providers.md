@@ -2,9 +2,26 @@ You can launch your own peers through Subutai virtual machines using Vagrant, a 
 
 Subutai has built Vagrant boxes, available on the Vagrant Cloud, for the following Vagrant providers:
 
+<table>
+  <tr>
+    <td>Vagrant provider (supported versions/editions)</td>
+    <td colspan="3">Supported OS</td>
+  </tr>
+  <tr>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td></td>
+  </tr> 
 
-| Vagrant provider (supported versions/editions) |\3. Supported OS |
-| --- | --- | --- | ----------- |
+<tr>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td></td>
+  </tr> 
+</table>
+
 |  | Linux | Mac | Windows |
 | VirtualBox (5.1.0 or higher) | ✅ | ✅ | ✅ |
 | Libvirt | ✅ |  |  |

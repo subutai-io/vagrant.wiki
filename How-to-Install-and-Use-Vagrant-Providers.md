@@ -6,4 +6,11 @@ Subutai has built Vagrant boxes, available on the Vagrant Cloud, for the followi
 | Vagrant provider (supported versions/editions) | | | Supported OS |
 | --- | --- | --- | ----------- |
 |  | Linux | Mac | Windows |
+| VirtualBox (5.1.0 or higher) | ✅ | ✅ | ✅ |
+| Libvirt | ✅ |  |  |
+| Hyper-V (8.1 or higher) |  |  | ✅ |
+| VMware Workstation (regular and Pro) | ✅ |  | ✅ |
+| VMware Fusion (regular and Pro) |  | ✅ |  |
+| Parallels Desktop (10 or higher; only Pro and Business editions) |  | ✅ |  |
+
 

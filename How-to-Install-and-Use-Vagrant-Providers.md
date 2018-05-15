@@ -115,12 +115,15 @@ Let’s launch a Subutai Peer using the Stretch box with the:
    `vagrant plugin install vagrant-subutai`
 
    `vagrant init subutai/stretch`
+
    `vagrant up --provider hyperv`
 
 * Vagrant VirtualBox provider:
 
    `vagrant plugin install vagrant-subutai`
+
    `vagrant plugin install vagrant-vbguest`
 
    `vagrant init subutai/stretch`
+
    `vagrant up --provider virtualbox`

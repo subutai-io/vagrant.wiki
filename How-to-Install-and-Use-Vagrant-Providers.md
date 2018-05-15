@@ -4,31 +4,53 @@ Subutai has built Vagrant boxes, available on the Vagrant Cloud, for the followi
 
 <table>
   <tr>
-    <td>Vagrant provider (supported versions/editions)</td>
+    <td rowspan="2">Vagrant provider (supported versions/editions)</td>
     <td colspan="3">Supported OS</td>
   </tr>
   <tr>
-   <td></td>
-   <td></td>
-   <td></td>
-   <td></td>
+   <td>Linux</td>
+   <td>Mac</td>
+   <td>Windows</td>
   </tr> 
 
 <tr>
+   <td>VirtualBox (5.1.0 or higher)</td>
+   <td>✅</td>
+   <td>✅</td>
+   <td>✅</td>
+  </tr> 
+<tr>
+   <td>Libvirt</td>
+   <td> ✅</td>
    <td></td>
    <td></td>
+  </tr> 
+<tr>
+   <td>Hyper-V (8.1 or higher)</td>
    <td></td>
+   <td></td>
+   <td>✅</td>
+  </tr> 
+<tr>
+   <td>VMware Workstation (regular and Pro)</td>
+   <td>✅</td>
+   <td></td>
+   <td>✅</td>
+  </tr> 
+<tr>
+   <td>VMware Fusion (regular and Pro)</td>
+   <td></td>
+   <td>✅</td>
+   <td></td>
+  </tr> 
+<tr>
+   <td>Parallels Desktop (10 or higher; only Pro and Business editions)</td>
+   <td></td>
+   <td>✅</td>
    <td></td>
   </tr> 
 </table>
 
-|  | Linux | Mac | Windows |
-| VirtualBox (5.1.0 or higher) | ✅ | ✅ | ✅ |
-| Libvirt | ✅ |  |  |
-| Hyper-V (8.1 or higher) |  |  | ✅ |
-| VMware Workstation (regular and Pro) | ✅ |  | ✅ |
-| VMware Fusion (regular and Pro) |  | ✅ |  |
-| Parallels Desktop (10 or higher; only Pro and Business editions) |  | ✅ |  |
 
 You can choose from two boxes for each supported Vagrant provider. The boxes use a different Linux OS flavor for the guest virtual machine OS.
 

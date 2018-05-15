@@ -3,7 +3,7 @@ You can launch your own peers through Subutai virtual machines using Vagrant, a 
 Subutai has built Vagrant boxes, available on the Vagrant Cloud, for the following Vagrant providers:
 
 
-| Box | Description |
-| --- | ----------- |
-| subutai/stretch | This creates a VM based on Debian 9.x. (Recommended) | 
-| subutai/xenial | This creates a VM based on Ubuntu Server 16.04.3. |
+| Vagrant provider (supported versions/editions) | | | Supported OS |
+| --- | --- | --- | ----------- |
+|  | Linux | Mac | Windows |
+

@@ -11,7 +11,7 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | SUBUTAI_DESKTOP | false | bool | planned | installs peer with desktop, tray and p2p client |
 | SUBUTAI_MAN_TMPL | null | path | done | path to executable hook or management template to provision |
 | APT_PROXY_URL | null | URL | done | alters apt configuration to use this apt-proxy |
-| PROVISION | true | bool | done | enables or disables Subutai provisioning |
+| PROVISION | true | bool | done | enables or disables Subutai provisioning and Blueprint provisioning |
 | PASSWORD_OVERRIDE | null | string | done | overrides the `subutai` VM user's password, root is not effected |
 | AUTHORIZED_KEYS | null | path | done | appends (file specified by path value) contents to `subutai` and `root` user's `.ssh/authorized_keys` files |
 | BRIDGE | null | string | done | sets the name of the bridge interface to use on local hypervisor host |

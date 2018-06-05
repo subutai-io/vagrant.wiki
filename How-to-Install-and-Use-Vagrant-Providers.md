@@ -14,7 +14,7 @@ Subutai has built Vagrant boxes, available on the Vagrant Cloud, for the followi
   </tr> 
 
 <tr>
-   <td>VirtualBox (5.1.0 or higher)</td>
+   <td>VirtualBox (5.2.0 or higher)</td>
    <td>✅</td>
    <td>✅</td>
    <td>✅</td>

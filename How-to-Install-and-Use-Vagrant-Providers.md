@@ -74,6 +74,8 @@ To install and use the provider, on Linux variants only:
 
      For detailed instructions, see the documentation [here](https://github.com/vagrant-libvirt/vagrant-libvirt).
 
+     Before installing vagrant-libvirt provider, make sure to install its dependency packages from [here] (https://github.com/vagrant-libvirt/vagrant-libvirt).
+
 3. Install the Vagrant Subutai plugin.
 
      `vagrant plugin install vagrant-subutai`

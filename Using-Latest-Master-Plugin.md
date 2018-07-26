@@ -20,7 +20,7 @@ You can use them with the following providers:
 
 * virtualbox 
 * libvirt
-* vmware-desktop
+* vmware_desktop
 * parallels
 * hyperv
 

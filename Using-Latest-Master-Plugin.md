@@ -21,7 +21,6 @@ You can use them with the following providers:
 * virtualbox 
 * libvirt
 * vmware-desktop
-* vmware-fusion
 * parallels
 * hyperv
 

@@ -39,3 +39,14 @@ If you want to use another provider just add the provider switch like below for 
 vagrant init --minimal subutai/stretch-master
 SUBUTAI_ENV=master vagrant up --provider libvirt
 ```
+
+
+Update box and plugin
+---------------------
+To update box, run:
+
+    vagrant box update --box subutai/stretch-master --provider virtualbox
+
+To update plugin, run:
+
+    vagrant plugin update vagrant-subutai

@@ -3,7 +3,7 @@ Download and Install Plugin
 
 You first have to download and install the plugin:
 
-**1. Download [here](https://ipfs.subutai.io/ipfs/QmbcwpazkcHzEYFDa6fBKND4MyGDEL62t4ht72qrzTaovt/vagrant-subutai-7.0.6.gem)**
+**1. Download [here](https://ipfs.subutai.io/ipfs/QmPMjhwBxtCi4tkUE8J2Hg8uBFcmjge6ohdR5muQsqALU3/vagrant-subutai-7.0.6.gem)**
 
 **2. Install plugin:**
 

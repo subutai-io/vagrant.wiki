@@ -19,7 +19,7 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | SUBUTAI_DISK_PATH | null | path | done | sets the path of VM disk |
 | SUBUTAI_ENV_TYPE | null | string | done | Blueprint Provisioning environment type (`bazaar` or `peer`) | 
 | SUBUTAI_NAME | My Peer | string | done | sets the name of the peer  |
-| SUBUTAI_SCOPE | Public | string | done | sets the peer's scope (`Public` or  `Private`) |
+| SUBUTAI_SCOPE | Public | string | done | sets the peer's scope (`Public`, `Shared` or  `Private`) |
 | SUBUTAI_USERNAME | `admin` | string | done | the name of the peer console user with admin rights |
 | SUBUTAI_PASSWORD | null | string | done | the password of the PeerOs user with admin rights |
 | USER_VARIABLES | null | JSON Object | done | sets the Blueprint's user-variables Ex: `{"environmentName": "My Environment"}` |

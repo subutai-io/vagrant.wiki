@@ -31,11 +31,9 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | LIBVIRT_NO_BRIDGE | false | bool | done | `enable`/`disable` bridge interface |
 | BAZAAR_NO_AUTO | false | bool | done | `enable`/`disable` auto registration PeerOs to Bazaar |
 | BLUEPRINT_NO_AUTO | false | bool | planned | `enable`/`disable` automatic blueprint provisioning |
-| APT_PROXY_URL | null | URL | planned | alters apt configuration to use this apt-proxy |
+| APT_PROXY_URL | null | URL | planned | alters apt configuration to use a deb pkg proxy like acng, may require additional configuration to allow for some package repositories to work like the oracle jvm repo etc|
 
 **NOTE**: the console `admin` user password needs to be set to something other than `secret`
-
-Some of these may change. Nothing is guaranteed.
 
 <!--
 PARENT_PATH: Guides

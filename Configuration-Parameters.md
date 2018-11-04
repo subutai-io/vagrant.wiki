@@ -10,7 +10,6 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | SUBUTAI_CPU | 2 | int | done | virtual CPU's assign to the VM |
 | SUBUTAI_DESKTOP | false | bool | done | installs peer with desktop, ControlCenter and p2p client |
 | SUBUTAI_MAN_TMPL | null | path | done | path to executable hook or management template to provision |
-| APT_PROXY_URL | null | URL | planned | alters apt configuration to use this apt-proxy |
 | PROVISION | true | bool | done | enables or disables Subutai provisioning and Blueprint provisioning |
 | PASSWORD_OVERRIDE | null | string | done | overrides the `subutai` VM user's password, root is not effected |
 | AUTHORIZED_KEYS | null | path | done | appends (file specified by path value) contents to `subutai` and `root` user's `.ssh/authorized_keys` files |
@@ -31,7 +30,8 @@ All parameters specified on the CLI are the same as those used in the `vagrant-s
 | LIBVIRT_MACVTAP | false | bool | done | use macvtap interface | 
 | LIBVIRT_NO_BRIDGE | false | bool | done | `enable`/`disable` bridge interface |
 | BAZAAR_NO_AUTO | false | bool | done | `enable`/`disable` auto registration PeerOs to Bazaar |
-| BLUEPRINT_NO_AUTO | false | bool | done | `enable`/`disable` automatic blueprint provisioning |
+| BLUEPRINT_NO_AUTO | false | bool | planned | `enable`/`disable` automatic blueprint provisioning |
+| APT_PROXY_URL | null | URL | planned | alters apt configuration to use this apt-proxy |
 
 **NOTE**: the console `admin` user password needs to be set to something other than `secret`
 

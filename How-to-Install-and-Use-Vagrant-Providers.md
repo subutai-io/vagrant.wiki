@@ -52,10 +52,9 @@ Subutai has built Vagrant boxes, available on the Vagrant Cloud, for the followi
 </table>
 
 
-You can choose from two boxes for each supported Vagrant provider. The boxes use a different Linux OS flavor for the guest virtual machine OS.
+You can use following box for each supported Vagrant provider. 
 
-* Debian 9.x (Stretch) https://app.vagrantup.com/subutai/boxes/stretch
-* Ubuntu 16.04 (Xenial) https://app.vagrantup.com/subutai/boxes/xenial  
+* Debian 9.x (Stretch) https://app.vagrantup.com/subutai/boxes/stretch  
 
 ### Libvirt
 Between Libvirt's QEMU and KVM hypervisors with remote management capabilities, the Vagrant Subutai plugin currently supports only the local KVM hypervisor.
